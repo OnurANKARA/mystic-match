@@ -1,0 +1,175 @@
+<%- include('parcalar/baslik') %>
+
+<div class="sonuc-ust-alan animate-fade-in">
+  <h1 class="sonuc-basligi">Kozmik Uyum Raporu</h1>
+  <p class="kullanici-bilgisi">
+    <strong><%= kisi1.ad %> <%= kisi1.soyad %></strong> <span>&</span> <strong><%= kisi2.ad %> <%= kisi2.soyad %></strong>
+  </p>
+</div>
+
+<!-- ================= UYUM SKORU VE DETAYLARI PANELİ ================= -->
+<div class="kart cam-kart uyum-ozet-karti animate-slide-up-1">
+  <div class="uyum-puan-alani">
+    <div class="dairesel-grafik">
+      <svg viewBox="0 0 36 36" class="dairesel-svg">
+        <path class="daire-arkalik" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="daire-doluluk" stroke-dasharray="<%= uyum.genelOran %>, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+      </svg>
+      <div class="yuzde-yazisi"><%= uyum.genelOran %>%</div>
+    </div>
+    <div class="puan-aciklamasi">
+      <h2 class="uyum-seviyesi-baslik">Genel Kozmik Uyum</h2>
+      <p class="genel-yorum"><%= uyum.genelAciklama %></p>
+    </div>
+  </div>
+
+  <div class="uyum-detay-izgarasi">
+    <!-- Astroloji / Element Uyumu -->
+    <div class="uyum-detay-kart">
+      <div class="detay-kart-ust">
+        <span class="detay-kart-ikon">☾</span>
+        <div>
+          <h4>Astrolojik Element Uyumu</h4>
+          <p class="element-eslesmesi"><%= kisi1.burc.element %> & <%= kisi2.burc.element %></p>
+        </div>
+        <div class="detay-puan"><%= uyum.elementOrani %>%</div>
+      </div>
+      <p class="detay-aciklama-yazi"><%= uyum.elementAciklamasi %></p>
+    </div>
+
+    <!-- Numerolojik İsim Uyumu -->
+    <div class="uyum-detay-kart">
+      <div class="detay-kart-ust">
+        <span class="detay-kart-ikon">★</span>
+        <div>
+          <h4>Numerolojik İsim Uyumu</h4>
+          <p class="numeroloji-eslesmesi">Kader ve Ruh Güdüsü Sayıları</p>
+        </div>
+        <div class="detay-puan"><%= uyum.numerolojiOrani %>%</div>
+      </div>
+      <div class="sayi-karsilastirma-satirlari">
+        <div class="sayi-karsilastirma">
+          <span>Kader Sayıları:</span>
+          <strong><%= kisi1.kader.sayi %></strong> & <strong><%= kisi2.kader.sayi %></strong>
+          <span class="rozet rozet-kader-uyum"><%= uyum.kaderOrani %>% Uyum</span>
+        </div>
+        <div class="sayi-karsilastirma">
+          <span>Ruh Güdüsü:</span>
+          <strong><%= kisi1.ruhGudusu.sayi %></strong> & <strong><%= kisi2.ruhGudusu.sayi %></strong>
+          <span class="rozet rozet-ruh-uyum"><%= uyum.ruhGudusuOrani %>% Uyum</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= BİREYSEL ANALİZ RAPORLARI ================= -->
+<h2 class="bolum-basligi animate-fade-in">Bireysel Kozmik Haritalar</h2>
+
+<div class="bireysel-rapor-izgarasi">
+  <!-- 1. Kişi Raporu -->
+  <div class="kart cam-kart sonuc-karti bireysel-kart animate-slide-up-2">
+    <h3 class="bireysel-kisi-adi">✦ <%= kisi1.ad %> <%= kisi1.soyad %></h3>
+    <span class="dogum-tarihi-etiket">Doğum Tarihi: <%= kisi1.dogumTarihi %></span>
+
+    <hr class="kart-ayrac">
+
+    <!-- Burç -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">☾</span>
+        <div>
+          <h5>Güneş Burcu</h5>
+          <h4><%= kisi1.burc.isim %></h4>
+        </div>
+      </div>
+      <div class="detay-satirlari">
+        <span class="rozet rozet-element"><%= kisi1.burc.element %></span>
+        <span class="rozet rozet-nitelik"><%= kisi1.burc.nitelik %></span>
+        <span class="rozet rozet-gezegen">🪐 <%= kisi1.burc.gezegen %></span>
+      </div>
+      <p class="analiz-metni"><%= kisi1.burc.aciklama %></p>
+    </div>
+
+    <!-- Kader Sayısı -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">★</span>
+        <div>
+          <h5>Kader Sayısı (<%= kisi1.kader.sayi %>)</h5>
+          <h4><%= kisi1.kader.ozet %></h4>
+        </div>
+      </div>
+      <p class="analiz-metni"><%= kisi1.kader.aciklama %></p>
+    </div>
+
+    <!-- Ruh Güdüsü -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">☸</span>
+        <div>
+          <h5>Ruh Güdüsü (<%= kisi1.ruhGudusu.sayi %>)</h5>
+          <h4><%= kisi1.ruhGudusu.ozet %></h4>
+        </div>
+      </div>
+      <p class="analiz-metni"><%= kisi1.ruhGudusu.aciklama %></p>
+    </div>
+  </div>
+
+  <!-- 2. Kişi Raporu -->
+  <div class="kart cam-kart sonuc-karti bireysel-kart animate-slide-up-3">
+    <h3 class="bireysel-kisi-adi">✦ <%= kisi2.ad %> <%= kisi2.soyad %></h3>
+    <span class="dogum-tarihi-etiket">Doğum Tarihi: <%= kisi2.dogumTarihi %></span>
+
+    <hr class="kart-ayrac">
+
+    <!-- Burç -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">☾</span>
+        <div>
+          <h5>Güneş Burcu</h5>
+          <h4><%= kisi2.burc.isim %></h4>
+        </div>
+      </div>
+      <div class="detay-satirlari">
+        <span class="rozet rozet-element"><%= kisi2.burc.element %></span>
+        <span class="rozet rozet-nitelik"><%= kisi2.burc.nitelik %></span>
+        <span class="rozet rozet-gezegen">🪐 <%= kisi2.burc.gezegen %></span>
+      </div>
+      <p class="analiz-metni"><%= kisi2.burc.aciklama %></p>
+    </div>
+
+    <!-- Kader Sayısı -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">★</span>
+        <div>
+          <h5>Kader Sayısı (<%= kisi2.kader.sayi %>)</h5>
+          <h4><%= kisi2.kader.ozet %></h4>
+        </div>
+      </div>
+      <p class="analiz-metni"><%= kisi2.kader.aciklama %></p>
+    </div>
+
+    <!-- Ruh Güdüsü -->
+    <div class="analiz-blok">
+      <div class="analiz-baslik-satiri">
+        <span class="analiz-ikon">☸</span>
+        <div>
+          <h5>Ruh Güdüsü (<%= kisi2.ruhGudusu.sayi %>)</h5>
+          <h4><%= kisi2.ruhGudusu.ozet %></h4>
+        </div>
+      </div>
+      <p class="analiz-metni"><%= kisi2.ruhGudusu.aciklama %></p>
+    </div>
+  </div>
+</div>
+
+<div class="alt-aksiyonlar animate-fade-in">
+  <a href="/uyum" class="kozmik-buton geri-butonu" id="geri-don-butonu">
+    <span>Yeni Uyum Hesapla</span>
+  </a>
+</div>
+
+<%- include('parcalar/altbilgi') %>

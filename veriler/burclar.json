@@ -1,0 +1,110 @@
+{
+  "Koç": {
+    "isim": "Koç",
+    "tarih_araligi": "21 Mart - 19 Nisan",
+    "element": "Ateş",
+    "nitelik": "Öncü",
+    "gezegen": "Mars",
+    "ozellikler": ["Cesur", "Kararlı", "Enerjik", "Lider", "Girişimci"],
+    "aciklama": "Koç burcu, Zodyak'ın ilk burcudur ve yeni başlangıçları simgeler. Ateş elementinin enerjisiyle doludur. Mars gezegeninin etkisi altında cesur, sabırsız, tutkulu ve lider ruhludurlar. Hayata karşı büyük bir yaşama sevinci ve heyecan beslerler."
+  },
+  "Boğa": {
+    "isim": "Boğa",
+    "tarih_araligi": "20 Nisan - 20 Mayıs",
+    "element": "Toprak",
+    "nitelik": "Sabit",
+    "gezegen": "Venüs",
+    "ozellikler": ["Sabırlı", "Güvenilir", "Sadık", "Kararlı", "Pratik"],
+    "aciklama": "Boğa burcu, güven ve istikrar arayışındadır. Toprak elementinin sağlamlığını taşır. Venüs'ün etkisiyle estetiğe, konfora ve doğaya düşkündür. Sabırlı, pratik ve son derece sadık bireylerdir."
+  },
+  "İkizler": {
+    "isim": "İkizler",
+    "tarih_araligi": "21 Mayıs - 20 Haziran",
+    "element": "Hava",
+    "nitelik": "Değişken",
+    "gezegen": "Merkür",
+    "ozellikler": ["İletişimci", "Meraklı", "Uyumlu", "Zeki", "Sosyal"],
+    "aciklama": "İkizler burcu, Merkür'ün yönetimi altında üstün iletişim yetenekleri ve merakla karakterize edilir. Hava elementinin hafifliğini ve hareketliliğini taşır. Sürekli yeni bilgiler öğrenmek ve bunları paylaşmak isterler."
+  },
+  "Yengeç": {
+    "isim": "Yengeç",
+    "tarih_araligi": "21 Haziran - 22 Temmuz",
+    "element": "Su",
+    "nitelik": "Öncü",
+    "gezegen": "Ay",
+    "ozellikler": ["Duygusal", "Koruyucu", "Şefkatli", "Sezgisel", "Sadık"],
+    "aciklama": "Yengeç burcu, duygusal derinliğin ve aile bağlarının simgesidir. Su elementinin sezgiselliğini ve hassasiyetini barındırır. Ay'ın etkisiyle empati yeteneği çok güçlüdür; sevdiklerini korumak ve kollamak onun için birincil amaçtır."
+  },
+  "Aslan": {
+    "isim": "Aslan",
+    "tarih_araligi": "23 Temmuz - 22 Ağustos",
+    "element": "Ateş",
+    "nitelik": "Sabit",
+    "gezegen": "Güneş",
+    "ozellikler": ["Cömert", "Yaratıcı", "Özgüvenli", "Sadık", "Karizmatik"],
+    "aciklama": "Aslan burcu, Güneş'in parlaklığını ve sıcaklığını yansıtır. Ateş elementinin coşkusuna sahiptir. Cömert, yaratıcı ve sahnede olmayı seven liderlerdir. Özgüveni yüksek, gururlu ve sevdiklerine karşı son derece cömerttirler."
+  },
+  "Başak": {
+    "isim": "Başak",
+    "tarih_araligi": "23 Ağustos - 22 Eylül",
+    "element": "Toprak",
+    "nitelik": "Değişken",
+    "gezegen": "Merkür",
+    "ozellikler": ["Analitik", "Titiz", "Çalışkan", "Pratik", "Yardımsever"],
+    "aciklama": "Başak burcu, detaylara verdiği önem ve düzen arzusuyla tanınır. Toprak elementinin düzenini ve Merkür'ün analitik zekasını taşır. Çalışkan, pratik, titiz ve çevresindekilere yardım etmeyi seven bir yapıya sahiptir."
+  },
+  "Terazi": {
+    "isim": "Terazi",
+    "tarih_araligi": "23 Eylül - 22 Ekim",
+    "element": "Hava",
+    "nitelik": "Öncü",
+    "gezegen": "Venüs",
+    "ozellikler": ["Adil", "Diplomatik", "Zarif", "Sanatsal", "Uyumlu"],
+    "aciklama": "Terazi burcu, denge, adalet ve ortaklık arayışını temsil eder. Hava elementinin zarafetini ve Venüs'ün estetik bakışını taşır. Diplomatik yetenekleri güçlü, barışçıl ve sanata eğilimlidirler."
+  },
+  "Akrep": {
+    "isim": "Akrep",
+    "tarih_araligi": "23 Ekim - 21 Kasım",
+    "element": "Su",
+    "nitelik": "Sabit",
+    "gezegen": "Plüton & Mars",
+    "ozellikler": ["Tutkulu", "Gizemli", "Kararlı", "Güçlü", "Sezgisel"],
+    "aciklama": "Akrep burcu, Zodyak'ın en gizemli ve dönüştürücü burçlarından biridir. Su elementinin derinliklerini ve Plüton'un dönüştürücü gücünü barındırır. Son derece sezgisel, tutkulu, kararlı ve sadık bir yapıları vardır."
+  },
+  "Yay": {
+    "isim": "Yay",
+    "tarih_araligi": "22 Kasım - 21 Aralık",
+    "element": "Ateş",
+    "nitelik": "Değişken",
+    "gezegen": "Jüpiter",
+    "ozellikler": ["İyimser", "Özgürlükçü", "Gezgin", "Felsefi", "Dürüst"],
+    "aciklama": "Yay burcu, keşfetmeyi ve öğrenmeyi sever. Ateş elementinin heyecanını ve Jüpiter'in şans ile genişleme enerjisini taşır. İyimser, özgürlüğüne düşkün, dürüst ve felsefi konulara meraklıdır."
+  },
+  "Oğlak": {
+    "isim": "Oğlak",
+    "tarih_araligi": "22 Aralık - 19 Ocak",
+    "element": "Toprak",
+    "nitelik": "Öncü",
+    "gezegen": "Satürn",
+    "ozellikler": ["Disiplinli", "Sorumluluk Sahibi", "Sabırlı", "Hırslı", "Gerçekçi"],
+    "aciklama": "Oğlak burcu, Satürn'ün disiplini ve zaman bilinciyle hareket eder. Toprak elementinin ayakları yere basan enerjisine sahiptir. Hırslı, sabırlı, sorumluluk sahibi ve kariyer odaklı olmalarıyla bilinirler."
+  },
+  "Kova": {
+    "isim": "Kova",
+    "tarih_araligi": "20 Ocak - 18 Şubat",
+    "element": "Hava",
+    "nitelik": "Sabit",
+    "gezegen": "Uranüs & Satürn",
+    "ozellikler": ["Özgün", "Yenilikçi", "Hümanist", "Bağımsız", "Entelektüel"],
+    "aciklama": "Kova burcu, toplumsal bilincin ve yenilikçi fikirlerin öncüsüdür. Hava elementinin özgürlüğünü ve Uranüs'ün sıra dışı enerjisini yansıtır. Hümanist, bağımsız, orijinal ve geleceğe odaklı düşünürler."
+  },
+  "Balık": {
+    "isim": "Balık",
+    "tarih_araligi": "19 Şubat - 20 Mart",
+    "element": "Su",
+    "nitelik": "Değişken",
+    "gezegen": "Neptün & Jüpiter",
+    "ozellikler": ["Düşsel", "Empatik", "Sanatsal", "Fedakar", "Mistik"],
+    "aciklama": "Balık burcu, Zodyak'ın son burcudur ve evrensel birliği temsil eder. Su elementinin sonsuz akışını ve Neptün'ün hayal gücünü barındırır. Son derece empatik, yaratıcı, fedakar ve mistik yönleri gelişmiş bireylerdir."
+  }
+}

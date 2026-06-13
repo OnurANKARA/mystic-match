@@ -1,0 +1,94 @@
+{
+  "kader": {
+    "1": {
+      "ozet": "Liderlik ve Bağımsızlık",
+      "aciklama": "Kader sayısı 1 olan kişiler, doğal liderlerdir. Kendi ayakları üzerinde durabilen, yaratıcı ve yenilikçidirler. Başkalarının izinden gitmek yerine kendi yollarını çizmeyi tercih ederler. Özgüvenleri yüksektir, ancak bazen bencil veya inatçı olma eğilimi gösterebilirler."
+    },
+    "2": {
+      "ozet": "İş Birliği ve Uyum",
+      "aciklama": "Kader sayısı 2 olan bireyler, barışçıl ve iş birlikçidir. Diplomasi, empati ve uyum onların en belirgin özellikleridir. Detaylara önem verirler ve mükemmel ortaklar olurlar. Karar vermede zorlanabilir veya aşırı hassas davranabilirler."
+    },
+    "3": {
+      "ozet": "Kendini İfade ve Yaratıcılık",
+      "aciklama": "Kader sayısı 3 olan kişiler, kendilerini ifade etme ve sanat konusunda yeteneklidir. Sosyal, neşeli, iyimser ve konuşkandırlar. Hayal güçleri çok geniştir. Odaklanma sorunları yaşayabilir veya enerjilerini çok fazla konuya dağıtabilirler."
+    },
+    "4": {
+      "ozet": "Çalışkanlık ve Düzen",
+      "aciklama": "Kader sayısı 4 olanlar, pratik, disiplinli ve güvenilirdir. Hayatlarını sağlam temeller üzerine kurarlar. Düzen, sadakat ve sıkı çalışma onlar için esastır. Değişime ayak uydurmakta zorlanabilir, inatçı ve katı fikirli olabilirler."
+    },
+    "5": {
+      "ozet": "Özgürlük ve Değişim",
+      "aciklama": "Kader sayısı 5 olan bireyler, özgürlüklerine son derece düşkündür. Yeni deneyimler, seyahatler ve maceralar hayatlarının merkezindedir. Çok yönlü ve uyumludurlar. Ancak kararsızlık, sabırsızlık ve odaklanamama gibi sorunlar yaşayabilirler."
+    },
+    "6": {
+      "ozet": "Sorumluluk ve Sevgi",
+      "aciklama": "Kader sayısı 6 olanlar, aile, sorumluluk ve sevgi odaklıdır. Koruyucu, şefkatli ve yardımseverdirler. Güzellik ve estetiğe önem verirler. Başkalarının sorunlarını aşırı üstlenme veya mükemmeliyetçi beklentiler nedeniyle yıpranabilirler."
+    },
+    "7": {
+      "ozet": "Analiz ve Bilgelik",
+      "aciklama": "Kader sayısı 7 olan kişiler, ruhsal ve zihinsel derinlik arayışındadır. Analitik, araştırmacı ve yalnızlığı seven bir yapıları vardır. Sırları çözmeyi, derin düşünmeyi severler. Bazen soğuk, mesafeli veya şüpheci görünebilirler."
+    },
+    "8": {
+      "ozet": "Güç ve Maddi Başarı",
+      "aciklama": "Kader sayısı 8 olanlar, organizasyon yeteneği, finansal zeka ve otorite ile ilişkilendirilir. Hırslı, kararlı ve pratik yöneticilerdir. Güç ve başarıya odaklanırlar. Güç tutkusuna kapılmamaları ve manevi değerleri dengede tutmaları gerekir."
+    },
+    "9": {
+      "ozet": "Hümanizm ve Evrensellik",
+      "aciklama": "Kader sayısı 9 olan kişiler, evrensel sevgi, şefkat ve insancıllıkla doludur. Cömert, sanatsal ve fedakardırlar. Dünyayı daha iyi bir yer yapma arzusu taşırlar. Geçmişe takılı kalma veya aşırı fedakarlık sonucu hayal kırıklığı yaşama riskleri vardır."
+    },
+    "11": {
+      "ozet": "Sezgisel Önder (Üstat Sayı)",
+      "aciklama": "Kader sayısı 11 olanlar, yüksek düzeyde sezgi ve ruhsal farkındalığa sahiptir. İnsanlara ilham veren birer ışık kaynağıdırlar. Çift 1'in enerjisiyle hem liderlik hem de yüksek hassasiyet barındırırlar. Gerginlik ve aşırı kaygıya dikkat etmelidirler."
+    },
+    "22": {
+      "ozet": "Büyük Mimar (Üstat Sayı)",
+      "aciklama": "Kader sayısı 22 olan kişiler, büyük hayalleri gerçeğe dönüştürme potansiyeline sahiptir. Pratiklikle vizyonu birleştirirler. Topluma büyük fayda sağlayacak projeler inşa edebilirler. Bu büyük enerjinin getirdiği sorumluluk altında ezilmemelidirler."
+    }
+  },
+  "ruh_gudusu": {
+    "1": {
+      "ozet": "Bağımsızlık ve Özgürlük Arzusu",
+      "aciklama": "Ruhunuz en çok kendi kararlarını almayı ve bağımsız olmayı arzular. Bir numara olmak, öncülük etmek ve kendi gücünüzü kanıtlamak içsel motivasyonunuzdur."
+    },
+    "2": {
+      "ozet": "Barış ve Bağ Kurma Arzusu",
+      "aciklama": "Ruhunuz sevgi, uyum ve yakın ilişkiler arayışındadır. İnsanlarla iş birliği yapmak, barışı sağlamak ve duygusal olarak güvende hissetmek istersiniz."
+    },
+    "3": {
+      "ozet": "Yaratıcılık ve Kendini İfade Arzusu",
+      "aciklama": "Ruhunuz neşeyi, yaratıcılığı ve kendinizi sanatsal ya da sözel olarak ifade etmeyi özler. Hayattan keyif almak ve başkalarına ilham vermek istersiniz."
+    },
+    "4": {
+      "ozet": "Güvenlik ve Düzen Arzusu",
+      "aciklama": "Ruhunuz düzenli, güvenli ve istikrarlı bir yaşamın özlemini çeker. Çalışıp üretmek, kurallar çerçevesinde hareket etmek ve kalıcı yapılar oluşturmak istersiniz."
+    },
+    "5": {
+      "ozet": "Macera ve Değişim Arzusu",
+      "aciklama": "Ruhunuz sınırlanmaktan nefret eder; sürekli seyahat etmek, yeni şeyler deneyimlemek ve özgürce hareket etmek ister. Rutinler sizi daraltır."
+    },
+    "6": {
+      "ozet": "Hizmet ve Sevgi Arzusu",
+      "aciklama": "Ruhunuz sevdiklerinize bakım vermek, yuvanızı güzelleştirmek ve çevrenize huzur yaymak ister. Sorumluluk almak ve sevilmek en büyük ihtiyacınızdır."
+    },
+    "7": {
+      "ozet": "Bilgi ve Ruhsal Derinlik Arzusu",
+      "aciklama": "Ruhunuz gerçeğin peşindedir. Meditasyon, felsefe, yalnızlık ve olayların ardındaki derin anlamları öğrenmek iç dünyanızı besler."
+    },
+    "8": {
+      "ozet": "Güç ve Başarı Arzusu",
+      "aciklama": "Ruhunuz dünyevi başarıyı, gücü, kontrolü ve finansal bağımsızlığı arzular. Büyük işler başarmak ve takdir edilmek istersiniz."
+    },
+    "9": {
+      "ozet": "İnsanlığa Hizmet Arzusu",
+      "aciklama": "Ruhunuz evrensel sevgiyle doludur. Karşılıksız yardım etmek, dünyayı iyileştirmek, sanatsal yaratımlar yapmak ve bütüne katkı sağlamak istersiniz."
+    },
+    "11": {
+      "ozet": "Aydınlanma ve İlham Verme Arzusu (Üstat)",
+      "aciklama": "Ruhunuz sıradanlığın ötesine geçip insanlığa rehberlik etmeyi, yüksek bilinci ve manevi uyanışı deneyimlemeyi arzular."
+    },
+    "22": {
+      "ozet": "Kalıcı Eserler Bırakma Arzusu (Üstat)",
+      "aciklama": "Ruhunuz büyük vizyonları dünyada somut hale getirmeyi, insanlık için devasa sistemler veya kalıcı yapılar inşa etmeyi özler."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Bağımlılıklar (Dependencies)
+node_modules/
+jspm_packages/
+
+# Günlük dosyaları (Logs)
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# İşletim sistemi dosyaları (OS files)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editör / IDE ayarları
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env

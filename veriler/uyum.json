@@ -1,0 +1,81 @@
+{
+  "element_uyumu": {
+    "Ateş": {
+      "Ateş": {
+        "oran": 90,
+        "aciklama": "Ateşli ve son derece tutkulu bir birliktelik. İki tarafın da enerjisi ve heyecanı çok yüksektir. Ancak zaman zaman ortaya çıkabilecek ego çatışmalarına ve ani öfke patlamalarına karşı dikkatli olunmalıdır."
+      },
+      "Hava": {
+        "oran": 95,
+        "aciklama": "Harika bir kozmik uyum! Hava elementi Ateş'in coşkusunu ve vizyonunu besler, onu söndürmeden parlatır. Birlikte son derece sosyal, entelektüel, hareketli ve macera dolu bir ilişki kurarlar."
+      },
+      "Toprak": {
+        "oran": 50,
+        "aciklama": "Dengeli ama emek isteyen bir ilişki. Toprak, Ateş'in aşırılıklarını sakinleştirip onu sabitleyebilir; ancak çok fazla kısıtlayıcı veya kuralcı davranırsa Ateş bu durumdan hızla sıkılabilir."
+      },
+      "Su": {
+        "oran": 40,
+        "aciklama": "Duygusal açıdan çok yoğun fakat bir o kadar da zorlayıcı bir ilişki. Su Ateş'in hevesini söndürebilir, Ateş ise Su'yu duygusal olarak buharlaştırabilir. İlişkiyi sürdürmek için hassas dengeler kurulmalıdır."
+      }
+    },
+    "Hava": {
+      "Ateş": {
+        "oran": 95,
+        "aciklama": "Harika bir kozmik uyum! Hava elementi Ateş'in coşkusunu ve vizyonunu besler, onu söndürmeden parlatır. Birlikte son derece sosyal, entelektüel, hareketli ve macera dolu bir ilişki kurarlar."
+      },
+      "Hava": {
+        "oran": 80,
+        "aciklama": "Zihinsel düzeyde mükemmel bir eşleşme. İletişiminiz çok güçlüdür, saatlerce konuşabilirsiniz. Ancak duygusal derinliği yakalamakta ve pratik/maddi konuları çözmekte zorluk yaşayabilirsiniz."
+      },
+      "Toprak": {
+        "oran": 45,
+        "aciklama": "Farklı dünyaların ve yaklaşımların birlikteliği. Hava'nın uçarı ve değişken fikirleri, pratik, garantici ve geleneksel Toprak'ı yorabilir. Karşılıklı saygı ve sınırlar kritik rol oynar."
+      },
+      "Su": {
+        "oran": 35,
+        "aciklama": "Hava zihin ve mantıkla hareket ederken, Su derin duygularla yaşar. Su'yun yoğun duygusal paylaşım beklentileri, Hava'ya mantık dışı gelebilir ve aralarında anlaşılma problemleri yaratabilir."
+      }
+    },
+    "Toprak": {
+      "Ateş": {
+        "oran": 50,
+        "aciklama": "Dengeli ama emek isteyen bir ilişki. Toprak, Ateş'in aşırılıklarını sakinleştirip onu sabitleyebilir; ancak çok fazla kısıtlayıcı veya kuralcı davranırsa Ateş bu durumdan hızla sıkılabilir."
+      },
+      "Hava": {
+        "oran": 45,
+        "aciklama": "Farklı dünyaların ve yaklaşımların birlikteliği. Hava'nın uçarı ve değişken fikirleri, pratik, garantici ve geleneksel Toprak'ı yorabilir. Karşılıklı saygı ve sınırlar kritik rol oynar."
+      },
+      "Toprak": {
+        "oran": 85,
+        "aciklama": "Son derece güvenli, sadık, ayakları yere basan ve istikrarlı bir birliktelik. Hayata bakış açınız ve beklentileriniz birebir uyuşur. Tek tehlike, ilişkinin zamanla fazla rutinleşip monotonlaşmasıdır."
+      },
+      "Su": {
+        "oran": 90,
+        "aciklama": "Mükemmel bir tamamlayıcılık. Su Toprak'ı besler, yeşertir ve ona hayat verir. Toprak ise Su'ya güvenli sınırlar sunarak onu dağılmaktan kurtarır. Çok yapıcı ve kalıcı bir ilişki yapısıdır."
+      }
+    },
+    "Su": {
+      "Ateş": {
+        "oran": 40,
+        "aciklama": "Duygusal açıdan çok yoğun fakat bir o kadar da zorlayıcı bir ilişki. Su Ateş'in hevesini söndürebilir, Ateş ise Su'yu duygusal olarak buharlaştırabilir. İlişkiyi sürdürmek için hassas dengeler kurulmalıdır."
+      },
+      "Hava": {
+        "oran": 35,
+        "aciklama": "Hava zihin ve mantıkla hareket ederken, Su derin duygularla yaşar. Su'yun yoğun duygusal paylaşım beklentileri, Hava'ya mantık dışı gelebilir ve aralarında anlaşılma problemleri yaratabilir."
+      },
+      "Toprak": {
+        "oran": 90,
+        "aciklama": "Mükemmel bir tamamlayıcılık. Su Toprak'ı besler, yeşertir ve ona hayat verir. Toprak ise Su'ya güvenli sınırlar sunarak onu dağılmaktan kurtarır. Çok yapıcı ve kalıcı bir ilişki yapısıdır."
+      },
+      "Su": {
+        "oran": 85,
+        "aciklama": "Çok derin, sezgisel, romantik ve empatik bir bağ. Konuşmadan bile birbirinizi hissedebilirsiniz. Ancak rasyonel ve dünyevi kararlar alırken ikinizin de mantıklı olmakta zorlanma ihtimali vardır."
+      }
+    }
+  },
+  "numeroloji_gruplari": {
+    "zihinsel": [1, 5, 7],
+    "pratik": [2, 4, 8, 22],
+    "sosyal": [3, 6, 9, 11]
+  }
+}

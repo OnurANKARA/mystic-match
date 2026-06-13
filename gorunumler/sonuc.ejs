@@ -1,0 +1,86 @@
+<%- include('parcalar/baslik') %>
+
+<div class="sonuc-ust-alan animate-fade-in">
+  <h1 class="sonuc-basligi">Kozmik Analiz Raporu</h1>
+  <p class="kullanici-bilgisi">Sevgili <strong><%= ad %> <%= soyad %></strong> için hazırlanan analiz raporu. (Doğum Tarihi: <%= dogumTarihi %>)</p>
+</div>
+
+<div class="sonuc-izgara">
+  <!-- Astroloji Kartı -->
+  <div class="kart cam-kart sonuc-karti burc-karti animate-slide-up-1">
+    <div class="kart-ust">
+      <div class="ikon-dairesi">
+        <span class="kart-ikon">☾</span>
+      </div>
+      <div>
+        <h2 class="kart-basligi">Astrolojik Burç</h2>
+        <span class="alt-etiket">Zodyak Analizi</span>
+      </div>
+    </div>
+    
+    <% if (burc) { %>
+      <div class="ana-sonuc"><%= burc.isim %></div>
+      <div class="detay-satirlari">
+        <span class="rozet rozet-element"><%= burc.element %></span>
+        <span class="rozet rozet-nitelik"><%= burc.nitelik %></span>
+        <span class="rozet rozet-gezegen">🪐 <%= burc.gezegen %></span>
+      </div>
+      
+      <div class="ozellikler-listesi">
+        <% burc.ozellikler.forEach(function(ozellik) { %>
+          <span class="ozellik-etiket">✦ <%= ozellik %></span>
+        <% }); %>
+      </div>
+
+      <p class="detay-aciklama"><%= burc.aciklama %></p>
+    <% } else { %>
+      <p class="detay-aciklama">Burç bilgileri yüklenemedi.</p>
+    <% } %>
+  </div>
+
+  <!-- Kader Sayısı Kartı -->
+  <div class="kart cam-kart sonuc-karti kader-karti animate-slide-up-2">
+    <div class="kart-ust">
+      <div class="ikon-dairesi">
+        <span class="kart-ikon">★</span>
+      </div>
+      <div>
+        <h2 class="kart-basligi">Kader Sayısı</h2>
+        <span class="alt-etiket">İfade & Yaşam Yolu</span>
+      </div>
+    </div>
+    
+    <div class="ana-sonuc rakam-sonuc"><%= kader.sayi %></div>
+    <div class="detay-satirlari">
+      <span class="rozet rozet-sayi-baslik"><%= kader.ozet %></span>
+    </div>
+    <p class="detay-aciklama"><%= kader.aciklama %></p>
+  </div>
+
+  <!-- Ruh Güdüsü Kartı -->
+  <div class="kart cam-kart sonuc-karti ruh-karti animate-slide-up-3">
+    <div class="kart-ust">
+      <div class="ikon-dairesi">
+        <span class="kart-ikon">☸</span>
+      </div>
+      <div>
+        <h2 class="kart-basligi">Ruh Güdüsü</h2>
+        <span class="alt-etiket">Kalp Arzusu & Öz</span>
+      </div>
+    </div>
+    
+    <div class="ana-sonuc rakam-sonuc"><%= ruhGudusu.sayi %></div>
+    <div class="detay-satirlari">
+      <span class="rozet rozet-sayi-baslik"><%= ruhGudusu.ozet %></span>
+    </div>
+    <p class="detay-aciklama"><%= ruhGudusu.aciklama %></p>
+  </div>
+</div>
+
+<div class="alt-aksiyonlar animate-fade-in">
+  <a href="/" class="kozmik-buton geri-butonu" id="geri-don-butonu">
+    <span>Yeni Analiz Yap</span>
+  </a>
+</div>
+
+<%- include('parcalar/altbilgi') %>

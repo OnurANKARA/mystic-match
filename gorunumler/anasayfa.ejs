@@ -1,0 +1,39 @@
+<%- include('parcalar/baslik') %>
+
+<div class="kart cam-kart giris-karti animate-fade-in">
+  <div class="kart-baslik-alan">
+    <h1 class="baslik-serisi">Kişisel Kozmik Analiz</h1>
+    <p class="kart-aciklama">İsminizin ve doğum tarihinizin arkasındaki gizemli numerolojik titreşimleri ve astrolojik etkileri öğrenmek için bilgilerinizi doldurun.</p>
+  </div>
+
+  <% if (hata) { %>
+    <div class="hata-kutusu">
+      <span class="hata-ikonu">⚠</span>
+      <p class="hata-mesaji"><%= hata %></p>
+    </div>
+  <% } %>
+
+  <form action="/hesapla" method="POST" class="kozmik-form">
+    <div class="form-grubu">
+      <label for="ad" class="form-etiket">Adınız</label>
+      <input type="text" id="ad" name="ad" class="form-girdi" placeholder="Örn: Ahmet" required autocomplete="given-name">
+    </div>
+
+    <div class="form-grubu">
+      <label for="soyad" class="form-etiket">Soyadınız</label>
+      <input type="text" id="soyad" name="soyad" class="form-girdi" placeholder="Örn: Yılmaz" required autocomplete="family-name">
+    </div>
+
+    <div class="form-grubu">
+      <label for="dogumTarihi" class="form-etiket">Doğum Tarihiniz</label>
+      <input type="date" id="dogumTarihi" name="dogumTarihi" class="form-girdi" required>
+    </div>
+
+    <button type="submit" class="kozmik-buton" id="hesapla-butonu">
+      <span>Hesaplamayı Başlat</span>
+      <span class="buton-isik"></span>
+    </button>
+  </form>
+</div>
+
+<%- include('parcalar/altbilgi') %>

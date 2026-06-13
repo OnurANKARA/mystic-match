@@ -1,0 +1,66 @@
+<%- include('parcalar/baslik') %>
+
+<div class="kart cam-kart giris-karti-genis animate-fade-in">
+  <div class="kart-baslik-alan">
+    <h1 class="baslik-serisi">Kozmik Uyum Analizi</h1>
+    <p class="kart-aciklama">İki kişi arasındaki astrolojik element tabiatını ve isimlerin numerolojik titreşimlerini (Kader ve Ruh Güdüsü sayılarını) analiz ederek kozmik uyum oranınızı keşfedin.</p>
+  </div>
+
+  <% if (hata) { %>
+    <div class="hata-kutusu">
+      <span class="hata-ikonu">⚠</span>
+      <p class="hata-mesaji"><%= hata %></p>
+    </div>
+  <% } %>
+
+  <form action="/uyum" method="POST" class="kozmik-form">
+    <div class="form-sutunlari">
+      <!-- 1. Kişi Bilgileri -->
+      <div class="form-sutun">
+        <h3 class="sutun-baslik">✦ 1. Kişi (Sizin Bilgileriniz)</h3>
+        
+        <div class="form-grubu">
+          <label for="ad1" class="form-etiket">Adınız</label>
+          <input type="text" id="ad1" name="ad1" class="form-girdi" placeholder="Örn: Ahmet" required autocomplete="given-name">
+        </div>
+
+        <div class="form-grubu">
+          <label for="soyad1" class="form-etiket">Soyadınız</label>
+          <input type="text" id="soyad1" name="soyad1" class="form-girdi" placeholder="Örn: Yılmaz" required autocomplete="family-name">
+        </div>
+
+        <div class="form-grubu">
+          <label for="dogumTarihi1" class="form-etiket">Doğum Tarihiniz</label>
+          <input type="date" id="dogumTarihi1" name="dogumTarihi1" class="form-girdi" required>
+        </div>
+      </div>
+
+      <!-- 2. Kişi Bilgileri -->
+      <div class="form-sutun">
+        <h3 class="sutun-baslik">✦ 2. Kişi (Partner / İlişki Bilgileri)</h3>
+        
+        <div class="form-grubu">
+          <label for="ad2" class="form-etiket">Partnerinizin Adı</label>
+          <input type="text" id="ad2" name="ad2" class="form-girdi" placeholder="Örn: Ayşe" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="soyad2" class="form-etiket">Partnerinizin Soyadı</label>
+          <input type="text" id="soyad2" name="soyad2" class="form-girdi" placeholder="Örn: Demir" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="dogumTarihi2" class="form-etiket">Partnerinizin Doğum Tarihi</label>
+          <input type="date" id="dogumTarihi2" name="dogumTarihi2" class="form-girdi" required>
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="kozmik-buton" id="hesapla-butonu">
+      <span>Kozmik Uyumu Hesapla</span>
+      <span class="buton-isik"></span>
+    </button>
+  </form>
+</div>
+
+<%- include('parcalar/altbilgi') %>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kozmik Analiz - Astroloji ve Numeroloji Hesaplama</title>
+  <meta name="description" content="Kişisel ad, soyad ve doğum tarihinizle burcunuzu, elementinizi, kader sayınızı ve ruh güdünüzü hemen hesaplayın.">
+  <!-- Google Fonts - Outfit & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Stil Dosyası -->
+  <link rel="stylesheet" href="/css/stil.css">
+</head>
+<body>
+  <!-- Yıldızlı Gökyüzü Arka Planı -->
+  <div class="kozmik-arka-plan">
+    <div class="yildizlar"></div>
+    <div class="sis-1"></div>
+    <div class="sis-2"></div>
+  </div>
+
+  <header class="kozmik-baslik">
+    <div class="logo-konteyner">
+      <span class="kozmik-logo">✧ KOZMİK HESAPLAMA ✧</span>
+      <p class="kozmik-alt-baslik">Astroloji & Numeroloji Portalı</p>
+    </div>
+    <!-- Navigasyon Menüsü -->
+    <nav class="kozmik-nav">
+      <a href="/" class="nav-link <%= (typeof aktifSekme !== 'undefined' && aktifSekme === 'kisisel') ? 'aktif' : '' %>">Kişisel Analiz</a>
+      <a href="/uyum" class="nav-link <%= (typeof aktifSekme !== 'undefined' && aktifSekme === 'uyum') ? 'aktif' : '' %>">Kozmik Uyum</a>
+    </nav>
+  </header>
+  
+  <main class="ana-konteyner">
